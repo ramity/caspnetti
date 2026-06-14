@@ -2,6 +2,7 @@ docker/**/agent/data/*
 docker/**/agent-ui/data/*
 docker/**/mariadb/data/*
 docker/**/mssql/data/*
+docker/**/nginx/logs/*
 bin/
 obj/
 *.local
