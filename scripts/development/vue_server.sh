@@ -1,3 +1,3 @@
 #!/bin/bash
 
-docker exec -it caspnett_vue_development bash -c "npm start"
+docker exec -it caspnetti_vue_development bash -c "npm start"
